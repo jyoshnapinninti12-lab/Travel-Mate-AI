@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Builds
+client/dist/
+dist/
+
+# Env files
+.env
+.env.local
+server/.env
+client/.env
+client/.env.local
+
+# Local demo storage
+server/data/
+data/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
